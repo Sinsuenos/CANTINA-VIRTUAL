@@ -5221,3 +5221,66 @@ a.nectar-cabin-card {
   object-fit: cover;
 }
 .jerkmate-live-card span { color: var(--amber); }
+
+
+/* ── Consistent square affiliate campaign cards ── */
+.campaign-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 300px));
+  justify-content: center;
+  gap: 24px;
+  width: min(100%, 1000px);
+  margin: 28px auto 34px;
+  padding: 0 14px;
+}
+.campaign-square-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  color: var(--amber);
+  text-decoration: none;
+  text-align: center;
+  padding: 16px;
+  border: 1px solid rgba(218,177,42,.38);
+  border-radius: 6px;
+  background: rgba(10,14,23,.82);
+  box-shadow: 0 0 18px rgba(218,177,42,.08);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.campaign-square-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--amber);
+  box-shadow: 0 0 24px rgba(218,177,42,.18);
+}
+.campaign-square-title,
+.campaign-square-description {
+  display: block;
+  width: 100%;
+  color: var(--amber) !important;
+  font-family: 'Courier New', 'Lucida Console', monospace;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 0 0 12px rgba(218,177,42,.45);
+}
+.campaign-square-title {
+  font-size: 16px;
+  letter-spacing: .16em;
+}
+.campaign-square-description {
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: .08em;
+}
+.campaign-square-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 1px solid rgba(218,177,42,.24);
+}
+@media (max-width: 640px) {
+  .campaign-banner-grid { grid-template-columns: minmax(0, 300px); }
+}
