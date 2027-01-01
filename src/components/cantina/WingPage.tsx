@@ -149,6 +149,8 @@ export function WingPage({ districtId }: { districtId: string }) {
           </svg>
         </button>
 
+        {districtId !== 'jerkmate-live' && (
+<>
         <div
           className="mariposa"
           style={{ top: '12%', right: '8%', color: '#ff69b4' }}
@@ -163,6 +165,8 @@ export function WingPage({ districtId }: { districtId: string }) {
             🦋
           </span>
         </div>
+</>
+        )}
 
         {district && <DistrictScene district={district} />}
 
