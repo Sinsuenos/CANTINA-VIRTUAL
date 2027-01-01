@@ -22,7 +22,7 @@ interface PageProps {
   params: Promise<{ wing: string }>;
 }
 
-/* ── Static generation for all 10 wings ── */
+/* ── Static generation for all 12 wings ── */
 export function generateStaticParams() {
   return WING_SLUGS.map((wing) => ({ wing }));
 }
@@ -40,6 +40,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     'dating': {
       title: 'Dating — Cantina Virtual',
       description: 'Connect with real people tonight. The best adult dating offers curated in one place.',
+    },
+    'my-free-cams': {
+      title: 'My Free Cams — Cantina Virtual',
+      description: 'A live grid of streaming cam rooms, updated by the provider.',
     },
     'live-cams': {
       title: 'Live Cams — Cantina Virtual',
