@@ -5491,3 +5491,136 @@ a.nectar-cabin-card {
     min-height: 1600px;
   }
 }
+
+
+/* ── Jerkmate Live: full-width room with bottom navigation only ── */
+body:has(.cantina-layout-jerkmate) .site-footer {
+  display: none !important;
+}
+.cantina-layout-jerkmate {
+  min-height: 100vh;
+  width: 100%;
+}
+.cantina-layout-jerkmate .cantina-main {
+  width: 100%;
+  min-width: 0;
+  margin-left: 0 !important;
+  padding-bottom: 104px;
+  overflow-x: hidden;
+}
+.cantina-layout-jerkmate .district-scene-bg,
+.cantina-layout-jerkmate .district-scene-overlay {
+  left: 0 !important;
+}
+.cantina-layout-jerkmate .sidebar-hub.sidebar-hub-jerkmate {
+  position: fixed !important;
+  top: auto !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 76px !important;
+  min-height: 76px;
+  padding: 6px 10px max(6px, env(safe-area-inset-bottom)) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  overflow: hidden;
+  z-index: 70;
+  border-top: 1px solid rgba(218,177,42,.35);
+  border-right: 0;
+  background: rgba(7,10,17,.97);
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate > .sidebar-brand,
+.cantina-layout-jerkmate .sidebar-hub-jerkmate > .sidebar-divider,
+.cantina-layout-jerkmate .sidebar-hub-jerkmate > .sidebar-footer {
+  display: none !important;
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-back-hub {
+  flex: 0 0 auto;
+  width: auto;
+  min-height: 42px;
+  margin: 0;
+  padding: 8px 10px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-nav {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+  padding: 0 2px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-nav li {
+  flex: 0 0 auto;
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-item {
+  width: auto;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid rgba(218,177,42,.2);
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-item-name {
+  font-size: 11px;
+  line-height: 1;
+  letter-spacing: .04em;
+}
+.cantina-layout-jerkmate .jerkmate-live-room {
+  width: 100%;
+  max-width: 1120px;
+  padding: 26px 12px 32px;
+  margin-inline: auto;
+}
+.cantina-layout-jerkmate .jerkmate-live-widget {
+  width: min(100%, 720px);
+  min-height: 0;
+  margin-inline: auto;
+}
+.cantina-layout-jerkmate .jerkmate-bottom-promos,
+.cantina-layout-jerkmate .jerkmate-bottom-points,
+.cantina-layout-jerkmate .wing-promo-stack {
+  display: none !important;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies .mariposa-left {
+  left: max(12px, calc((100% - 820px) / 2)) !important;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies .mariposa-right {
+  right: max(12px, calc((100% - 820px) / 2)) !important;
+}
+@media (max-width: 768px) {
+  .cantina-layout-jerkmate .cantina-main {
+    padding-bottom: 92px;
+  }
+  .cantina-layout-jerkmate .sidebar-hub.sidebar-hub-jerkmate {
+    height: 68px !important;
+    min-height: 68px;
+    padding-inline: 6px !important;
+  }
+  .cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-back-hub {
+    padding: 7px;
+    font-size: 0;
+  }
+  .cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-back-hub svg {
+    width: 18px;
+    height: 18px;
+  }
+  .cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-item {
+    min-height: 38px;
+    padding: 7px 9px;
+  }
+  .cantina-layout-jerkmate .sidebar-hub-jerkmate .sidebar-item-name {
+    font-size: 10px;
+  }
+}
