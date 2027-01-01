@@ -5389,9 +5389,6 @@ a.nectar-cabin-card {
   margin: 0 auto;
   overflow: visible;
 }
-.jerkmate-live-widget > script {
-  display: none;
-}
 @media (max-width: 640px) {
   .jerkmate-live-room {
     padding: 14px 8px 24px;
