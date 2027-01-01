@@ -9,6 +9,7 @@ import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
 import { TransgenderCampaignBanners } from './TransgenderCampaignBanners';
 import { MyFreeCamsRoom } from './MyFreeCamsRoom';
+import { GayCampaignBanner } from './GayCampaignBanner';
 
 
 interface DistrictSceneProps {
@@ -65,6 +66,7 @@ export function DistrictScene({ district }: DistrictSceneProps) {
         )}
 
         {district.id === 'our-mission' && <TransgenderCampaignBanners />}
+        {district.id === 'niche' && <GayCampaignBanner />}
 
         {/* Encounter cards — the people inside this place */}
         <div className="district-encounters">
