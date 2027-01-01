@@ -250,29 +250,15 @@ public/
   vicky-milan-dating.png
 ```
 
-## 2027-01-01 — TransDate prerecorded Chat Head
+## 2027-01-01 — Twelve-wing structure and campaign placements
 
-- Added `src/components/cantina/TransDateChatHead.tsx`, a client-side loader for the supplied CrakRevenue prerecorded Chat Head script.
-- Mounted the widget only while the `our-mission` (TRANSGENDER) wing is active in `DistrictScene.tsx`.
-- Preserved the complete tracked destination: `https://t.datsk9.com/413627/6497?aff_sub=Cantina+&source=X&aff_sub5=SF_006OG000004lmDN`; passed `aff_sub4=AT_0018` to the widget loader.
-- The supplied embed was duplicated verbatim in the message; only one unique script was available. Used the direct affiliate destination, not the rebrand.ly short link.
-- Deployment: Vercel Production READY — commit `e5b61442272cd760f25fba6ba736902ce5bd4f09`, deployment `dpl_8YA1RV4JupAW52zUiXri9694fKp5`.
-- Production URL: https://cantina-virtual.vercel.app/
-- The new TransDate and Men's Nation banner assets were not added in this pass; user reserved them for the later website update.
-
-
-## 2027-01-01 — Dedicated My Free Cams Wing
-
-- Added a standalone `/my-free-cams` route and a new hub/sidebar entry labelled **My Free Cams**.
-- Added a dedicated live-feed room using the user's supplied CrakRevenue widget embed (16 cards, 4 columns × 4 rows, provider-controlled live feed and animation settings preserved exactly).
-- Styled the room in the existing Cantina midnight / gold / amber palette with responsive page framing.
-- Added English and Spanish hub labels and page metadata.
-- The pre-existing MYFREECAMS offer card in the general Live Cams wing remains unchanged.
-- Provider feed runtime/rendering still requires a live browser check after deployment; the code and deployment can be verified independently.
-
-
-## 2027-01-01 CORRECTION
-
-- The standalone My Free Cams wing was an incorrect interpretation and has been removed.
-- The CrakRevenue prerecorded chat-head widget remains attached to the existing TRANSGENDER wing (`our-mission`).
-- Added two linked campaign banners to the existing TRANSGENDER wing.
+- Restored **My Free Cams** as wing 12, immediately after Live Cams in the hub order.
+- Added a camera icon to its hub tile. The tile appears on the hub after the existing 18+ age gate.
+- Added the dedicated /my-free-cams route and the supplied CrakRevenue live widget script in MyFreeCamsRoom.tsx. The supplied widget parameters were retained exactly.
+- Included My Free Cams in the Nectar first-visit tracker; the total available points now derives from all 12 wings.
+- Updated the Nectar share copy to say **12 wings**.
+- Removed the TransDate chat-head loader from the TRANSGENDER wing. No chat head is mounted there.
+- TRANSGENDER wing now displays only the supplied TransDate banner asset and its existing tracked TransDate URL.
+- GAY wing now displays the second supplied artwork asset and links to the official MenNation destination https://mennation.com/.
+- The MenNation URL is the advertiser's direct destination, not a recovered CrakRevenue tracking URL. Do not substitute the ManFinder tracking URL for it.
+- Production build and deployment verification pending.
