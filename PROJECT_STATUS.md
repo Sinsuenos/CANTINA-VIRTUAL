@@ -269,3 +269,10 @@ public/
 - Added English and Spanish hub labels and page metadata.
 - The pre-existing MYFREECAMS offer card in the general Live Cams wing remains unchanged.
 - Provider feed runtime/rendering still requires a live browser check after deployment; the code and deployment can be verified independently.
+
+
+## 2027-01-01 CORRECTION
+
+- The standalone My Free Cams wing was an incorrect interpretation and has been removed.
+- The CrakRevenue prerecorded chat-head widget remains attached to the existing TRANSGENDER wing (`our-mission`).
+- Added two linked campaign banners to the existing TRANSGENDER wing.
