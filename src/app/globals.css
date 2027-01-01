@@ -5457,3 +5457,37 @@ a.nectar-cabin-card {
     font-size: clamp(30px, 8vw, 40px);
   }
 }
+
+
+/* ── Jerkmate Live: reserve the full asynchronous feed before bottom promos ── */
+@media (min-width: 769px) {
+  .cantina-layout-jerkmate .sidebar-hub {
+    width: 200px;
+  }
+  .cantina-layout-jerkmate .cantina-main {
+    margin-left: 220px;
+  }
+}
+.cantina-layout-jerkmate .jerkmate-live-room {
+  width: min(100%, 900px);
+  margin-inline: auto;
+}
+.cantina-layout-jerkmate .jerkmate-live-widget {
+  width: min(100%, 640px);
+  min-height: 1900px;
+  margin-inline: auto;
+  overflow: visible;
+}
+.cantina-layout-jerkmate .jerkmate-bottom-promos,
+.cantina-layout-jerkmate .jerkmate-bottom-points {
+  clear: both;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin-top: 32px;
+}
+@media (max-width: 768px) {
+  .cantina-layout-jerkmate .jerkmate-live-widget {
+    min-height: 1600px;
+  }
+}
