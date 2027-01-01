@@ -250,15 +250,14 @@ public/
   vicky-milan-dating.png
 ```
 
-## 2027-01-01 — Twelve-wing structure and campaign placements
 
-- Restored **My Free Cams** as wing 12, immediately after Live Cams in the hub order.
-- Added a camera icon to its hub tile. The tile appears on the hub after the existing 18+ age gate.
-- Added the dedicated /my-free-cams route and the supplied CrakRevenue live widget script in MyFreeCamsRoom.tsx. The supplied widget parameters were retained exactly.
-- Included My Free Cams in the Nectar first-visit tracker; the total available points now derives from all 12 wings.
-- Updated the Nectar share copy to say **12 wings**.
-- Removed the TransDate chat-head loader from the TRANSGENDER wing. No chat head is mounted there.
-- TRANSGENDER wing now displays only the supplied TransDate banner asset and its existing tracked TransDate URL.
-- GAY wing now displays the second supplied artwork asset and links to the official MenNation destination https://mennation.com/.
-- The MenNation URL is the advertiser's direct destination, not a recovered CrakRevenue tracking URL. Do not substitute the ManFinder tracking URL for it.
+## 2027-01-01 — Jerkmate Live and square campaign cards
+
+- Corrected the twelfth wing name to **Jerkmate Live**. My Free Cams is not a Cantina wing and no My Free Cams widget is mounted.
+- The twelfth hub tile keeps its camera icon and routes to /jerkmate-live after the age gate.
+- The Jerkmate Live room now links to the existing Jerkmate affiliate landing page and uses the Jerkmate banner asset. No unrelated Streamate widget is embedded.
+- Removed the incorrect MyFreeCamsRoom component and removed the former TransDate chat-head component.
+- Reworked campaign placements as square cards with a title above the image and a description below. The title and description share the Cantina amber type treatment.
+- TransDate remains on the TRANSGENDER wing. MenNation is on the GAY wing and links to its official destination, https://mennation.com/.
+- The Nectar passport copy says **12 wings** and Jerkmate Live is included in the wing tracker.
 - Production build and deployment verification pending.
