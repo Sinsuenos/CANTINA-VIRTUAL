@@ -522,7 +522,7 @@ export const DISTRICTS: District[] = [
     subtitle: '',
     neonClass: 'neon-cyan',
     dividerClass: 'divider-cyan',
-    description: 'The cantina meets the coast. Neon hums behind every screen.',
+    description: 'Build a character, shape a relationship, then take the story beyond chat: messages, voice and video calls, generated images, short cinematic episodes and multi-panel comics.',
     borderColor: 'rgba(0,245,255,0.3)',
     textColor: 'var(--cyan)',
     bgImage: '/ai-partners-bg.webp',
@@ -666,6 +666,10 @@ export const DISTRICTS: District[] = [
       {
         residentId: 'comix-harem-2',
         href: 'https://t.aagm.link/413627/7930/27128?aff_sub=GAMES&aff_sub2=CMXHRM&aff_sub3=LP5&source=CANTINA&aff_sub5=SF_006OG000004lmDN',
+      },
+      {
+        residentId: 'nectar-ai',
+        href: 'https://t.vlmai-5.com/413627/8393?aff_sub=Cantina++&source=X&aff_sub5=SF_006OG000004lmDN',
       },
     ],
   },
