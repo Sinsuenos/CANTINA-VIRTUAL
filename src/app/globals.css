@@ -5043,3 +5043,124 @@ a.nectar-cabin-card {
   }
   .transgender-campaign-banner { min-height: 110px; }
 }
+
+
+/* ── My Free Cams live widget room ── */
+.hub-card:nth-child(12) {
+  grid-column-start: 4;
+  grid-column-end: 5;
+}
+.hub-card-my-free-cams {
+  flex-direction: column;
+  gap: 10px;
+  border-color: rgba(212,160,23,.42);
+  box-shadow: 0 0 20px rgba(212,160,23,.08);
+}
+.hub-card-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--amber);
+  filter: drop-shadow(0 0 7px rgba(212,160,23,.42));
+}
+.myfreecams-room {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 1180px);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 64px) clamp(14px, 3vw, 34px) 42px;
+  color: var(--text-primary, #f5ead0);
+}
+.myfreecams-heading { text-align: center; margin: 0 auto 24px; }
+.myfreecams-eyebrow {
+  margin: 0 0 12px;
+  color: var(--amber);
+  font-size: 11px;
+  letter-spacing: .28em;
+  text-transform: uppercase;
+}
+.myfreecams-heading h2 {
+  margin: 0;
+  color: var(--amber);
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-shadow: 0 0 22px rgba(212,160,23,.22);
+}
+.myfreecams-heading p:last-child {
+  margin: 12px 0 0;
+  color: rgba(245,234,208,.72);
+  font-size: 14px;
+  letter-spacing: .04em;
+}
+.myfreecams-rule {
+  width: min(180px, 45%);
+  height: 1px;
+  margin: 0 auto 28px;
+  background: linear-gradient(90deg, transparent, var(--amber), transparent);
+}
+.myfreecams-feed-frame {
+  width: 100%;
+  min-height: 300px;
+  padding: clamp(8px, 2vw, 18px);
+  border: 1px solid rgba(212,160,23,.28);
+  border-radius: 8px;
+  background: rgba(5,8,14,.72);
+  box-shadow: 0 12px 42px rgba(0,0,0,.35), 0 0 24px rgba(212,160,23,.06);
+}
+.myfreecams-feed-mount {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-height: 280px;
+  overflow: hidden;
+}
+.myfreecams-feed-mount > script { display: none; }
+
+/* One supplied campaign graphic per relevant wing. */
+.transgender-campaign-banners,
+.gay-campaign-banners {
+  width: min(100%, 1040px);
+  margin: 24px auto 30px;
+  padding: 0 12px;
+  display: flex;
+  justify-content: center;
+}
+.transgender-campaign-banner,
+.gay-campaign-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 760px);
+  min-height: 110px;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(123,45,142,.42);
+  border-radius: 6px;
+  background: rgba(10,14,23,.72);
+  box-shadow: 0 0 18px rgba(123,45,142,.12);
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.transgender-campaign-banner:hover,
+.gay-campaign-banner:hover {
+  border-color: var(--amber);
+  box-shadow: 0 0 24px rgba(218,177,42,.2);
+  transform: translateY(-2px);
+}
+.transgender-campaign-banner img {
+  display: block;
+  width: 100%;
+  max-width: 720px;
+  max-height: 180px;
+  object-fit: contain;
+}
+.gay-campaign-banner img {
+  display: block;
+  width: min(100%, 260px);
+  max-height: 220px;
+  object-fit: contain;
+}
+@media (max-width: 640px) {
+  .myfreecams-room { padding: 24px 12px 32px; }
+  .myfreecams-feed-frame { padding: 6px; }
+  .transgender-campaign-banners, .gay-campaign-banners { margin: 18px auto 24px; }
+}
