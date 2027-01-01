@@ -8,7 +8,7 @@ import { MariposaCenterpiece } from '@/components/cantina/MariposaCenterpiece';
 import { SmokeParticles } from '@/components/cantina/SmokeParticles';
 import { SidebarHub } from '@/components/cantina/SidebarHub';
 import { DistrictScene } from '@/components/cantina/DistrictScene';
-import { PassportModal, NectarToast, type NectarToastData } from '@/components/nectar-engine';
+import { PassportModal, NectarToast, PointsWidget, type NectarToastData } from '@/components/nectar-engine';
 import { useNectarEngine } from '@/lib/nectar-engine';
 import { hasCelebrated, markCelebrated } from '@/lib/nectar-engine/store';
 import { trackWingView } from '@/lib/ga4';
@@ -205,6 +205,12 @@ export function WingPage({ districtId }: { districtId: string }) {
             🤖 AI Companion Reviews »
           </a>
         </div>
+
+        {districtId === 'jerkmate-live' && (
+          <div className="jerkmate-bottom-points">
+            <PointsWidget onViewPassport={() => setShowPassport(true)} />
+          </div>
+        )}
 
         {/* Nectar status — live points + future opportunities */}
         <div className="district-nectar-teaser">
