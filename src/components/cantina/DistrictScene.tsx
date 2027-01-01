@@ -7,6 +7,7 @@ import { DatingRoom } from './DatingRoom';
 import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
+import { TransDateChatHead } from './TransDateChatHead';
 
 
 interface DistrictSceneProps {
@@ -37,6 +38,8 @@ export function DistrictScene({ district }: DistrictSceneProps) {
 
       {/* Gradient overlay for readability */}
       <div className="district-scene-overlay" />
+
+      {district.id === 'our-mission' && <TransDateChatHead />}
 
       {/* Scene content */}
       <div className="district-scene-content">
