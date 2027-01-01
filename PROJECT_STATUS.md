@@ -311,3 +311,11 @@ public/
 - Applied the user's latest exact CrakRevenue widget configuration: Streamate, women, Hispanic, ages 20–29, skin 3, 250×250 iframe cards, **3 columns × 7 rows = 21 listings**, updated magenta filter, 1px aqua borders, English locale, and refreshed provider credentials.
 - Change is limited to `JerkmateLiveRoom.tsx`; no other wing was modified.
 - GitHub component commit: `5ab4139`. Vercel production and actual performer-feed verification pending.
+
+
+## 2027-01-01 — Jerkmate widget script refreshed
+
+- Replaced the Jerkmate Live embed URL with the user's latest supplied script exactly, including its `{offer_url_id}` landing macro, refreshed token, and English auto locale.
+- Preserved the 3 × 7 = 21 listing layout, Streamate provider, audience filters, square cards, magenta filter, and aqua 1px borders.
+- No other wing or page was changed.
+- GitHub component commit: `6c935d3843a0546422febfbe8fb7f50b35fefd73`. Vercel Production and actual live-performer rendering verification pending.
