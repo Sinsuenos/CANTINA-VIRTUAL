@@ -3,7 +3,7 @@
    ═══════════════════════════════════════════════════════════════
 
    12 sections, one per wing. IDs match district IDs in rooms.ts EXACTLY:
-     dating, live-cams, my-free-cams, ai-companions, fan-sites, pay-sites,
+     dating, live-cams, jerkmate-live, ai-companions, fan-sites, pay-sites,
      niche, gaming, our-mission, unique-offers, nectar, ai-porn-gen
 
    Phase 1: first visit to each wing = +10 points.
