@@ -3104,7 +3104,7 @@ body {
   min-height: 120px;
 }
 
-/* Third row: 3 remaining wings centered below the 2x4 grid */
+/* Third row: remaining wings below the 2x4 grid */
 .hub-card:nth-child(9) {
   grid-column-start: 1;
   grid-column-end: 2;
