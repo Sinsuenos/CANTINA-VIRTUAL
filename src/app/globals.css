@@ -5050,7 +5050,7 @@ a.nectar-cabin-card {
   grid-column-start: 4;
   grid-column-end: 5;
 }
-.hub-card-my-free-cams {
+.hub-card-jerkmate-live {
   flex-direction: column;
   gap: 10px;
   border-color: rgba(212,160,23,.42);
@@ -5164,3 +5164,60 @@ a.nectar-cabin-card {
   .myfreecams-feed-frame { padding: 6px; }
   .transgender-campaign-banners, .gay-campaign-banners { margin: 18px auto 24px; }
 }
+
+
+/* ── Jerkmate Live wing ── */
+.jerkmate-live-room {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 980px);
+  margin: 0 auto;
+  padding: clamp(28px, 5vw, 64px) 18px 48px;
+  color: var(--amber);
+  text-align: center;
+}
+.jerkmate-live-heading { margin: 0 auto 28px; }
+.jerkmate-live-eyebrow {
+  color: var(--amber);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .22em;
+  margin-bottom: 12px;
+}
+.jerkmate-live-heading h2 {
+  color: var(--amber);
+  font-size: clamp(28px, 5vw, 46px);
+  font-weight: 800;
+  letter-spacing: .12em;
+  text-shadow: 0 0 18px rgba(218,177,42,.45);
+}
+.jerkmate-live-heading p:last-child {
+  margin-top: 12px;
+  color: var(--amber);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.jerkmate-live-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: min(100%, 340px);
+  margin: 0 auto;
+  padding: 18px;
+  border: 1px solid rgba(218,177,42,.4);
+  border-radius: 8px;
+  background: rgba(10,14,23,.8);
+  color: var(--amber);
+  text-decoration: none;
+  font-weight: 800;
+  letter-spacing: .1em;
+}
+.jerkmate-live-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+.jerkmate-live-card span { color: var(--amber); }
