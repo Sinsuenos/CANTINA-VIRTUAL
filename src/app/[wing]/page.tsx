@@ -41,9 +41,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: 'Dating — Cantina Virtual',
       description: 'Connect with real people tonight. The best adult dating offers curated in one place.',
     },
-    'my-free-cams': {
-      title: 'My Free Cams — Cantina Virtual',
-      description: 'A live grid of streaming cam rooms, updated by the provider.',
+    'jerkmate-live': {
+      title: 'Jerkmate Live — Cantina Virtual',
+      description: 'Jerkmate live cam experience.',
     },
     'live-cams': {
       title: 'Live Cams — Cantina Virtual',
