@@ -8,6 +8,7 @@ import { MariposaCenterpiece } from '@/components/cantina/MariposaCenterpiece';
 import { SmokeParticles } from '@/components/cantina/SmokeParticles';
 import { SidebarHub } from '@/components/cantina/SidebarHub';
 import { DistrictScene } from '@/components/cantina/DistrictScene';
+import { JerkmateLiveRoom } from '@/components/cantina/JerkmateLiveRoom';
 import { PassportModal, NectarToast, type NectarToastData } from '@/components/nectar-engine';
 import { useNectarEngine } from '@/lib/nectar-engine';
 import { hasCelebrated, markCelebrated } from '@/lib/nectar-engine/store';
@@ -158,7 +159,7 @@ export function WingPage({ districtId }: { districtId: string }) {
           </div>
         </div>
 
-        {district && <DistrictScene district={district} />}
+        {district && (displayedDistrict === 'jerkmate-live' ? <JerkmateLiveRoom /> : <DistrictScene district={district} />)}
 
         <SmokeParticles />
 
