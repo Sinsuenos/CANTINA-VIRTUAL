@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 
 const CAM_WIDGET_SRC =
-  'https://crxcra.com/cams-widget-ext/script?landing_id=%7Boffer_url_id%7D&genders=f&ages=gc_20_29&ethnicities=hispanic&providers=streamate&skin=3&containerAlignment=center&cols=3&rows=7&number=21&background=transparent&useFeed=1&animateFeed=1&smoothAnimation=1&ratio=1&verticalSpace=10px&horizontalSpace=10px&colorFilter=%23e40ef3&colorFilterStrength=0.12&cardsBorderTop=6px&cardsBorderRight=6px&cardsBorderBottom=6px&cardsBorderLeft=6px&cardsBorderColor=%2313ebe6&AuxiliaryCSS=%0A&lang=auto&token=329360f0-0626-11f2-8c2a-3f884a7b8fcf&api_key=e29cea47e1b6b1c7c87f1102694938c38603a89a0edb2601197177e1dc291';
+  'https://crxcra.com/cams-widget-ext/script?landing_id=32514&genders=f&ages=gc_20_29&ethnicities=hispanic&providers=streamate&skin=3&containerAlignment=center&iframeHeight=250px&iframeWidth=250px&cols=3&rows=7&number=21&background=transparent&useFeed=1&animateFeed=1&smoothAnimation=1&ratio=1&verticalSpace=10px&horizontalSpace=10px&colorFilter=%23f60cdd&colorFilterStrength=0.12&cardsBorderTop=1px&cardsBorderRight=1px&cardsBorderBottom=1px&cardsBorderLeft=1px&cardsBorderColor=%230eeee9&AuxiliaryCSS=%0A&lang=en&token=e8b82f30-0628-11f2-8451-f922bd19335b&api_key=e29cea47e1b6b1c7c87f1102694938c38603a89a0edb2604801197177e1dc291';
 
 function JerkmateMascot() {
   return (
