@@ -1,6 +1,6 @@
 'use client';
 
-import Script from 'next/script';
+import { useEffect, useRef } from 'react';
 
 const CAM_WIDGET_SRC =
   'https://crxcra.com/cams-widget-ext/script?landing_id=%7Boffer_url_id%7D&genders=f&ages=gc_20_29&ethnicities=hispanic&providers=streammate&skin=2&containerAlignment=center&iframeHeight=250px&iframeWidth=250px&cols=3&rows=7&number=21&background=transparent&useFeed=1&animateFeed=1&smoothAnimation=1&ratio=0.75&verticalSpace=10px&horizontalSpace=10px&colorFilter=%231234f0&colorFilterStrength=0.12&cardsBorderTop=2px&cardsBorderRight=2px&cardsBorderBottom=2px&cardsBorderLeft=2px&cardsBorderColor=%23d714f5&AuxiliaryCSS=%0A&lang=auto&token=00a22df0-0622-11f2-9fb7-ab2c1320f9b3&api_key=e29cea47e1b6b1c7c87f1102694938c38603a89a0edb2601197177e1dc291';
@@ -33,6 +33,26 @@ function JerkmateMascot() {
 }
 
 export function JerkmateLiveRoom() {
+  const widgetRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const container = widgetRef.current;
+    if (!container) return;
+
+    // Load the provider script inside its own mount point. The provider uses
+    // document.currentScript.parentElement to place the camera grid; Next.js
+    // Script hoists scripts and breaks that placement contract.
+    const script = document.createElement('script');
+    script.src = CAM_WIDGET_SRC;
+    script.async = true;
+    container.appendChild(script);
+
+    return () => {
+      script.remove();
+      container.querySelectorAll('iframe').forEach((frame) => frame.remove());
+    };
+  }, []);
+
   return (
     <section className="jerkmate-live-room" aria-label="Jerkmate Live">
       <div className="jerkmate-live-heading">
