@@ -5357,3 +5357,12 @@ a.nectar-cabin-card {
     padding: 0 12px;
   }
 }
+
+
+.jerkmate-bottom-points {
+  width: min(100%, 760px);
+  margin: 0 auto;
+}
+.jerkmate-bottom-points .sidebar-nectar-wrap {
+  padding: 0;
+}
