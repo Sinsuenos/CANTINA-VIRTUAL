@@ -5366,3 +5366,37 @@ a.nectar-cabin-card {
 .jerkmate-bottom-points .sidebar-nectar-wrap {
   padding: 0;
 }
+
+
+/* Jerkmate Live: compact two-column feed layout */
+.jerkmate-live-room {
+  width: min(100%, 760px);
+  padding: 18px 12px 28px;
+}
+.jerkmate-live-heading {
+  margin: 0 auto 14px;
+}
+.jerkmate-live-heading h2 {
+  font-size: clamp(23px, 3.4vw, 34px);
+}
+.jerkmate-live-heading p:last-child {
+  margin-top: 6px;
+  font-size: 12px;
+}
+.jerkmate-live-widget {
+  width: min(100%, 640px);
+  min-height: 360px;
+  margin: 0 auto;
+  overflow: visible;
+}
+.jerkmate-live-widget > script {
+  display: none;
+}
+@media (max-width: 640px) {
+  .jerkmate-live-room {
+    padding: 14px 8px 24px;
+  }
+  .jerkmate-live-widget {
+    width: 100%;
+  }
+}
