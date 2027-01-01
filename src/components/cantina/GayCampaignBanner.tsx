@@ -10,7 +10,7 @@ export function GayCampaignBanner() {
         rel="noopener noreferrer sponsored"
         aria-label="Visit MenNation"
       >
-        <img src="/campaign-assets/transgender-brand-mark.jpg" alt="MenNation" loading="lazy" />
+        <img src="/campaign-assets/transgender-brand-mark.jpg" alt="Pride campaign mark" loading="lazy" />
       </a>
     </div>
   );
