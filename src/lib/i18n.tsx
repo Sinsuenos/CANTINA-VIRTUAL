@@ -202,6 +202,8 @@ export const T: Record<Lang, Record<string, string>> = {
       'LIVE TRANS PERFORMERS\nREADY TO CHAT',
     'resident.soda-offer.desc':
       'TRANS CAM MODELS\nON DEMAND',
+    'resident.nectar-ai.name': 'NECTAR AI',
+    'resident.nectar-ai.desc': 'IMMERSIVE AI COMPANIONS\\nMEMORY, VOICE & VIDEO',
     'resident.lusy-ai.name': 'LUSY AI',
     'resident.lusy-ai.desc': '',
     'resident.aff-adult-friend-finder.name': 'ADULT FRIEND FINDER',
@@ -424,6 +426,8 @@ export const T: Record<Lang, Record<string, string>> = {
       'PERFORMERS TRANS EN VIVO\nLISTAS PARA CHATEAR',
     'resident.soda-offer.desc':
       'MODELOS TRANS EN CAM\nA DEMANDA',
+    'resident.nectar-ai.name': 'NECTAR AI',
+    'resident.nectar-ai.desc': 'COMPAÑÍA IA INMERSIVA\\nMEMORIA, VOZ Y VIDEO',
     'resident.lusy-ai.name': 'LUSY AI',
     'resident.lusy-ai.desc': '',
     'resident.aff-adult-friend-finder.name': 'ADULT FRIEND FINDER',

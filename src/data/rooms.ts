@@ -40,6 +40,13 @@ export const RESIDENTS: Record<string, Resident> = {
     description: '',
     image: '/lusy-ai-300x250.png',
   },
+  'nectar-ai': {
+    id: 'nectar-ai',
+    name: 'NECTAR AI',
+    subtitle: '',
+    description: 'IMMERSIVE AI COMPANIONS\\nMEMORY, VOICE & VIDEO',
+    image: '/nectar-ai-300x250.png',
+  },
   'dating-encounter': {
     id: 'dating-encounter',
     name: 'Real Connections',
@@ -535,6 +542,10 @@ export const DISTRICTS: District[] = [
       {
         residentId: 'lusy-ai',
         href: 'https://t.vlmai-1.com/413627/10467/40747?aff_sub=AI&aff_sub2=LUSY&source=CANTINA&aff_sub5=SF_006OG000004lmDN',
+      },
+      {
+        residentId: 'nectar-ai',
+        href: 'https://t.vlmai-5.com/413627/8393?aff_sub=Cantina++&source=X&aff_sub5=SF_006OG000004lmDN',
       },
     ],
   },
