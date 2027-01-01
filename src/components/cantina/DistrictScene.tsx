@@ -8,6 +8,7 @@ import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
 import { TransDateChatHead } from './TransDateChatHead';
+import { MyFreeCamsRoom } from './MyFreeCamsRoom';
 
 
 interface DistrictSceneProps {
@@ -16,6 +17,11 @@ interface DistrictSceneProps {
 
 export function DistrictScene({ district }: DistrictSceneProps) {
   const { t } = useLang();
+
+  /* ── Dedicated live-feed room ── */
+  if (district.id === 'my-free-cams') {
+    return <MyFreeCamsRoom />;
+  }
 
   /* ── Immersive room overrides ── */
   if (district.id === 'dating') {
