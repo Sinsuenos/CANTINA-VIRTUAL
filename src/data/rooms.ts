@@ -285,6 +285,13 @@ export const RESIDENTS: Record<string, Resident> = {
     description: '',
     image: '/sexymeet-300x250.jpg',
   },
+  'deeper': {
+    id: 'deeper',
+    name: 'DEEPER',
+    subtitle: '',
+    description: 'CINEMATIC EROTIC STORYTELLING',
+    image: 'https://raw.githubusercontent.com/Sinsuenos/CANTINA-VIRTUAL/main/-DPR-300X250-ELLIE-NOVA-B.jpg',
+  },
   'dateplayer2-unique': {
     id: 'dateplayer2-unique',
     name: 'DATEPLAYER2',
@@ -652,6 +659,10 @@ export const DISTRICTS: District[] = [
     bgImage: '/games-bg.webp',
     encounters: [
       {
+        residentId: 'deeper',
+        href: '${aff}',
+      },
+      {
         residentId: 'manga-rpg',
         href: 'https://t.acust-9.com/413627/6621?aff_sub=GAMES&aff_sub2=MNGRPG&source=CANTINA&aff_sub5=SF_006OG000004lmDN',
       },
@@ -732,6 +743,10 @@ export const DISTRICTS: District[] = [
       {
         residentId: 'sexymeet',
         href: 'https://t.camsk7.com/413627/10392/0?aff_sub=UNIQUE&aff_sub2=CAMS&source=CANTINA&aff_sub5=SF_006OG000004lmDN',
+      },
+      {
+        residentId: 'deeper',
+        href: '${aff}',
       },
       {
         residentId: 'dateplayer2-unique',
