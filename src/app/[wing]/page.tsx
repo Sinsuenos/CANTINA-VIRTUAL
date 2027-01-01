@@ -41,6 +41,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       title: 'Dating — Cantina Virtual',
       description: 'Connect with real people tonight. The best adult dating offers curated in one place.',
     },
+    'my-free-cams': {
+      title: 'My Free Cams — Cantina Virtual',
+      description: 'A live grid of streaming cam rooms, updated by the provider.',
+    },
     'live-cams': {
       title: 'Live Cams — Cantina Virtual',
       description: 'Live webcam models performing in real time. Spanish beauties, top cam networks, free shows.',
