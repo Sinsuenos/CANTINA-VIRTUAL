@@ -270,3 +270,12 @@ public/
 - Increased the Jerkmate-only sidebar/content separation so the fixed sidebar cannot overlap the first camera listing; kept the sidebar compact and the feed centered.
 - Promotions and Nectar widgets remain after the live-feed area, not above the title or feed.
 - Production deployment verification pending.
+
+
+## 2027-01-01 — Jerkmate Live simplified layout
+
+- Removed GeneratePorn.ai, affiliate offer links, AI Companion promotion, Nectar points, Nectar progress teaser, and Nectar passport widget from Jerkmate Live entirely.
+- Replaced the left vertical sidebar on Jerkmate Live with a fixed horizontal bottom navigation bar; other wings retain their normal sidebar.
+- Jerkmate Live content now uses the full viewport width, with bottom space reserved for navigation.
+- Kept the JERKMATE LIVE heading, 14-camera widget configuration, and butterflies.
+- Production deployment verification pending.
