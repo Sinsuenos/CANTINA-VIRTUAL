@@ -62,9 +62,11 @@ export function JerkmateLiveRoom() {
       <section className="jerkmate-featured-reserve" aria-label="Featured model space">
         <span>FEATURED MODEL</span>
       </section>
-      <div className="jerkmate-live-widget" aria-label="Live cam listings">
-        <Script src={CAM_WIDGET_SRC} strategy="afterInteractive" />
-      </div>
+      <div
+        ref={widgetRef}
+        className="jerkmate-live-widget"
+        aria-label="Live cam listings"
+      />
     </section>
   );
 }
