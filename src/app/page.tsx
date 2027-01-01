@@ -261,7 +261,7 @@ function HubScreen() {
           {DISTRICTS.map((district, index) => (
             <button
               key={district.id}
-              className={`hub-card${district.id === 'ai-porn-gen' ? ' hub-card-featured' : ''}${district.id === 'my-free-cams' ? ' hub-card-my-free-cams' : ''}`}
+              className={`hub-card${district.id === 'ai-porn-gen' ? ' hub-card-featured' : ''}${district.id === 'jerkmate-live' ? ' hub-card-my-free-cams' : ''}`}
               role="listitem"
               data-district={district.id}
               style={{
