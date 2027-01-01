@@ -133,7 +133,7 @@ export function WingPage({ districtId }: { districtId: string }) {
   const district = DISTRICTS.find((d) => d.id === displayedDistrict);
 
   return (
-    <div className="cantina-layout">
+    <div className={`cantina-layout${districtId === 'jerkmate-live' ? ' cantina-layout-jerkmate' : ''}`}>
       <SidebarHub
         activeDistrict={activeDistrict}
         onDistrictChange={handleDistrictChange}
@@ -168,6 +168,7 @@ export function WingPage({ districtId }: { districtId: string }) {
 
         <SmokeParticles />
 
+        <div className={districtId === 'jerkmate-live' ? 'jerkmate-bottom-promos' : 'wing-promo-stack'}>
         {/* GeneratePorn.ai cross-promo banner - all wings except ai-porn-gen */}
         {activeDistrict !== 'ai-porn-gen' && (
           <a
@@ -230,6 +231,7 @@ export function WingPage({ districtId }: { districtId: string }) {
               {t.nectarFutureList}
             </p>
           </div>
+        </div>
         </div>
       </main>
 
