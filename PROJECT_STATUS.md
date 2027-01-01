@@ -1,6 +1,6 @@
 # CANTINA VIRTUAL — PROJECT STATUS
 
-> Last updated: 2026-08-11
+> Last updated: 2027-01-01
 > This file reflects the exact production state. Update after every deploy.
 
 ---
@@ -259,3 +259,13 @@ public/
 - Deployment: Vercel Production READY — commit `e5b61442272cd760f25fba6ba736902ce5bd4f09`, deployment `dpl_8YA1RV4JupAW52zUiXri9694fKp5`.
 - Production URL: https://cantina-virtual.vercel.app/
 - The new TransDate and Men's Nation banner assets were not added in this pass; user reserved them for the later website update.
+
+
+## 2027-01-01 — Dedicated My Free Cams Wing
+
+- Added a standalone `/my-free-cams` route and a new hub/sidebar entry labelled **My Free Cams**.
+- Added a dedicated live-feed room using the user's supplied CrakRevenue widget embed (16 cards, 4 columns × 4 rows, provider-controlled live feed and animation settings preserved exactly).
+- Styled the room in the existing Cantina midnight / gold / amber palette with responsive page framing.
+- Added English and Spanish hub labels and page metadata.
+- The pre-existing MYFREECAMS offer card in the general Live Cams wing remains unchanged.
+- Provider feed runtime/rendering still requires a live browser check after deployment; the code and deployment can be verified independently.
