@@ -162,7 +162,8 @@ export function WingPage({ districtId }: { districtId: string }) {
 
         <SmokeParticles />
 
-        <div className={districtId === 'jerkmate-live' ? 'jerkmate-bottom-promos' : 'wing-promo-stack'}>
+        {activeDistrict !== 'jerkmate-live' && (
+          <div className="wing-promo-stack">
         {/* GeneratePorn.ai cross-promo banner - all wings except ai-porn-gen */}
         {activeDistrict !== 'ai-porn-gen' && (
           <a
@@ -232,7 +233,7 @@ export function WingPage({ districtId }: { districtId: string }) {
             </p>
           </div>
         </div>
-        </div>
+        )}
       </main>
 
       {/* Nectar toast */}
