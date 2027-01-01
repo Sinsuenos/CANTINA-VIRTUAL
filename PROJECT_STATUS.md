@@ -287,3 +287,11 @@ public/
 - Changed Jerkmate Live to append the provider script directly inside the dedicated camera-widget container after client mount, preserving the supplied 3-column × 7-row (21 listing) configuration, branding, mascot, and reserved featured-model area.
 - Removed the obsolete CSS rule that hid a direct child script in the widget container.
 - GitHub commits: `7a766e0` (mount fix) and `f736563` (CSS cleanup). Vercel production verification pending.
+
+## 2027-01-01 — Jerkmate Live route integration correction
+
+- Root cause of the missing Jerkmate Live page content: the dedicated `JerkmateLiveRoom` component existed but `WingPage` never imported or rendered it. The route was still rendering the generic `DistrictScene`, so the robot, featured-model reserve, and live-feed mount were not on the page.
+- Updated `WingPage` to render `JerkmateLiveRoom` only when the selected/displayed wing is `jerkmate-live`; all other wings continue using `DistrictScene`.
+- The CrakRevenue widget URL is explicitly configured for **3 columns × 7 rows = 21 listings** (`cols=3`, `rows=7`, `number=21`).
+- Preserved the JERK/MATE aqua-pink title, mascot, empty Featured Model reserve, butterflies, and compact bottom navigation. The Jerkmate page remains free of promo and Nectar blocks.
+- GitHub fix commit: `2525484`. Vercel production verification pending.
