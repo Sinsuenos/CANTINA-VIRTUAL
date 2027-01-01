@@ -9,9 +9,7 @@ export function JerkmateLiveRoom() {
   return (
     <section className="jerkmate-live-room" aria-label="Jerkmate Live">
       <div className="jerkmate-live-heading">
-        <p className="jerkmate-live-eyebrow">CANTINA VIRTUAL · LIVE</p>
         <h2>JERKMATE LIVE</h2>
-        <p>Live rooms. Real-time action. Step inside.</p>
       </div>
       <div className="jerkmate-live-widget" aria-label="Live cam listings">
         <Script src={CAM_WIDGET_SRC} strategy="afterInteractive" />
