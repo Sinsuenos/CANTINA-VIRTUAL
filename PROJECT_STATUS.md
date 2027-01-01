@@ -295,3 +295,11 @@ public/
 - The CrakRevenue widget URL is explicitly configured for **3 columns × 7 rows = 21 listings** (`cols=3`, `rows=7`, `number=21`).
 - Preserved the JERK/MATE aqua-pink title, mascot, empty Featured Model reserve, butterflies, and compact bottom navigation. The Jerkmate page remains free of promo and Nectar blocks.
 - GitHub fix commit: `2525484`. Vercel production verification pending.
+
+## 2027-01-01 — Jerkmate Live widget settings refresh
+
+- Applied the latest user-supplied CrakRevenue embed URL to the existing Jerkmate-only client-side mount.
+- Confirmed the grid remains **3 columns × 7 rows = 21 listings** (`cols=3`, `rows=7`, `number=21`).
+- Updated the provider skin to 3, card ratio to 1:1, magenta color filter, aqua 6px card borders, and the newly supplied token/API credentials.
+- No other wing, widget, navigation, or page content was changed.
+- GitHub component commit: `08a0106`. Vercel production deployment and route verification pending.
