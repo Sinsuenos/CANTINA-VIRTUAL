@@ -319,3 +319,11 @@ public/
 - Preserved the 3 × 7 = 21 listing layout, Streamate provider, audience filters, square cards, magenta filter, and aqua 1px borders.
 - No other wing or page was changed.
 - GitHub component commit: `6c935d3843a0546422febfbe8fb7f50b35fefd73`. Vercel Production and actual live-performer rendering verification pending.
+
+
+## 2027-01-01 — Jerkmate landing ID resolved
+
+- Replaced the unresolved literal `{offer_url_id}` macro in the CrakRevenue widget URL with the confirmed Jerkmate offer URL ID `32514` from the user's tracking link.
+- Restored the explicit 250px × 250px iframe dimensions from the supplied embed settings.
+- Kept the direct in-container script mount, 3 × 7 = 21 listings, filters, skin, and branding unchanged. No other wing was modified.
+- GitHub component commit: `c2ab75b316b10288707dcc6d1f0cbb437c655979`. Production deployment and actual feed visibility verification pending.
