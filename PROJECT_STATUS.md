@@ -279,3 +279,11 @@ public/
 - Jerkmate Live content now uses the full viewport width, with bottom space reserved for navigation.
 - Kept the JERKMATE LIVE heading, 14-camera widget configuration, and butterflies.
 - Production deployment verification pending.
+
+
+## 2027-01-01 — Jerkmate Live camera feed mount fix
+
+- Diagnosed why the 21-camera feed was absent: the third-party embed was loaded through Next.js `Script`, which can relocate the script away from the provider's expected mount element. The provider relies on its executing script's parent element to mount the feed.
+- Changed Jerkmate Live to append the provider script directly inside the dedicated camera-widget container after client mount, preserving the supplied 3-column × 7-row (21 listing) configuration, branding, mascot, and reserved featured-model area.
+- Removed the obsolete CSS rule that hid a direct child script in the widget container.
+- GitHub commits: `7a766e0` (mount fix) and `f736563` (CSS cleanup). Vercel production verification pending.
