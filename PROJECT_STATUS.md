@@ -249,3 +249,13 @@ public/
   trans-offer.png
   vicky-milan-dating.png
 ```
+
+## 2027-01-01 — TransDate prerecorded Chat Head
+
+- Added `src/components/cantina/TransDateChatHead.tsx`, a client-side loader for the supplied CrakRevenue prerecorded Chat Head script.
+- Mounted the widget only while the `our-mission` (TRANSGENDER) wing is active in `DistrictScene.tsx`.
+- Preserved the complete tracked destination: `https://t.datsk9.com/413627/6497?aff_sub=Cantina+&source=X&aff_sub5=SF_006OG000004lmDN`; passed `aff_sub4=AT_0018` to the widget loader.
+- The supplied embed was duplicated verbatim in the message; only one unique script was available. Used the direct affiliate destination, not the rebrand.ly short link.
+- Deployment: Vercel Production READY — commit `e5b61442272cd760f25fba6ba736902ce5bd4f09`, deployment `dpl_8YA1RV4JupAW52zUiXri9694fKp5`.
+- Production URL: https://cantina-virtual.vercel.app/
+- The new TransDate and Men's Nation banner assets were not added in this pass; user reserved them for the later website update.
