@@ -8,6 +8,7 @@ import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
 import { TransDateChatHead } from './TransDateChatHead';
+import { TransgenderCampaignBanners } from './TransgenderCampaignBanners';
 
 
 interface DistrictSceneProps {
@@ -60,6 +61,8 @@ export function DistrictScene({ district }: DistrictSceneProps) {
         {(district.id === 'ai-companions' || district.id === 'gaming') && (
           <NectarSpotlight context={district.id === 'gaming' ? 'games' : 'ai'} />
         )}
+
+        {district.id === 'our-mission' && <TransgenderCampaignBanners />}
 
         {/* Encounter cards — the people inside this place */}
         <div className="district-encounters">
