@@ -303,3 +303,11 @@ public/
 - Updated the provider skin to 3, card ratio to 1:1, magenta color filter, aqua 6px card borders, and the newly supplied token/API credentials.
 - No other wing, widget, navigation, or page content was changed.
 - GitHub component commit: `08a0106`. Vercel production deployment and route verification pending.
+
+
+## 2027-01-01 — Jerkmate PPS widget URL correction
+
+- Replaced the unresolved `{offer_url_id}` landing macro with the confirmed offer URL ID `32514` from the user's Jerkmate PPS tracking link.
+- Applied the user's latest exact CrakRevenue widget configuration: Streamate, women, Hispanic, ages 20–29, skin 3, 250×250 iframe cards, **3 columns × 7 rows = 21 listings**, updated magenta filter, 1px aqua borders, English locale, and refreshed provider credentials.
+- Change is limited to `JerkmateLiveRoom.tsx`; no other wing was modified.
+- GitHub component commit: `5ab4139`. Vercel production and actual performer-feed verification pending.
