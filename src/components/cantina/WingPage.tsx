@@ -149,24 +149,14 @@ export function WingPage({ districtId }: { districtId: string }) {
           </svg>
         </button>
 
-        {districtId !== 'jerkmate-live' && (
-<>
-        <div
-          className="mariposa"
-          style={{ top: '12%', right: '8%', color: '#ff69b4' }}
-        >
-          <span className="mariposa-wing">🦋</span>
+        <div className="jerkmate-butterflies" aria-hidden="true">
+          <div className="mariposa mariposa-left" style={{ color: '#ff69b4' }}>
+            <span className="mariposa-wing">🦋</span>
+          </div>
+          <div className="mariposa mariposa-right" style={{ color: '#ff69b4', animationDelay: '-3s' }}>
+            <span className="mariposa-wing" style={{ animationDelay: '-0.2s' }}>🦋</span>
+          </div>
         </div>
-        <div
-          className="mariposa"
-          style={{ top: '35%', left: '5%', color: '#ff69b4', animationDelay: '-3s' }}
-        >
-          <span className="mariposa-wing" style={{ animationDelay: '-0.2s' }}>
-            🦋
-          </span>
-        </div>
-</>
-        )}
 
         {district && <DistrictScene district={district} />}
 
