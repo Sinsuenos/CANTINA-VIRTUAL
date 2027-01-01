@@ -5400,3 +5400,60 @@ a.nectar-cabin-card {
     width: 100%;
   }
 }
+
+
+/* Jerkmate Live: butterflies frame the feed, never sit above the heading */
+.cantina-layout-jerkmate .cantina-main {
+  position: relative;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies .mariposa {
+  top: 42% !important;
+  font-size: 1.65rem;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies .mariposa-left {
+  left: 2% !important;
+  right: auto !important;
+}
+.cantina-layout-jerkmate .jerkmate-butterflies .mariposa-right {
+  right: 2% !important;
+  left: auto !important;
+}
+.cantina-layout-jerkmate .jerkmate-live-room {
+  width: min(100%, 760px);
+  padding: 24px 12px 28px;
+}
+.cantina-layout-jerkmate .jerkmate-live-heading {
+  margin: 0 auto 14px;
+}
+.cantina-layout-jerkmate .jerkmate-live-heading h2 {
+  font-size: clamp(36px, 4.8vw, 52px);
+  font-weight: 900;
+  letter-spacing: .1em;
+}
+.cantina-layout-jerkmate .jerkmate-live-widget {
+  width: min(100%, 640px);
+  margin: 0 auto;
+}
+@media (max-width: 900px) {
+  .cantina-layout-jerkmate .jerkmate-butterflies .mariposa-left {
+    left: 1% !important;
+  }
+  .cantina-layout-jerkmate .jerkmate-butterflies .mariposa-right {
+    right: 1% !important;
+  }
+}
+@media (max-width: 640px) {
+  .cantina-layout-jerkmate .jerkmate-butterflies .mariposa {
+    font-size: 1rem;
+    top: 46% !important;
+  }
+  .cantina-layout-jerkmate .jerkmate-live-heading h2 {
+    font-size: clamp(30px, 8vw, 40px);
+  }
+}
