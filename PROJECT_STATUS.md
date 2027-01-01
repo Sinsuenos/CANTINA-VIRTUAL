@@ -261,3 +261,12 @@ public/
 - TransDate remains on the TRANSGENDER wing. MenNation is on the GAY wing and links to its official destination, https://mennation.com/.
 - The Nectar passport copy says **12 wings** and Jerkmate Live is included in the wing tracker.
 - Production build and deployment verification pending.
+
+
+## 2027-01-01 — Jerkmate Live spacing correction
+
+- Confirmed the prior production deployment is READY on the canonical production alias.
+- Corrected the remaining Jerkmate Live layout issue: reserve vertical space for the asynchronous 2-column × 7-row camera feed so GeneratePorn.ai, affiliate promotions, Nectar points, and progress content cannot appear immediately beneath the heading while the feed initializes.
+- Increased the Jerkmate-only sidebar/content separation so the fixed sidebar cannot overlap the first camera listing; kept the sidebar compact and the feed centered.
+- Promotions and Nectar widgets remain after the live-feed area, not above the title or feed.
+- Production deployment verification pending.
