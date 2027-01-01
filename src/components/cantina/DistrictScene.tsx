@@ -8,7 +8,7 @@ import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
 import { TransgenderCampaignBanners } from './TransgenderCampaignBanners';
-import { MyFreeCamsRoom } from './MyFreeCamsRoom';
+import { JerkmateLiveRoom } from './JerkmateLiveRoom';
 import { GayCampaignBanner } from './GayCampaignBanner';
 
 
@@ -24,8 +24,8 @@ export function DistrictScene({ district }: DistrictSceneProps) {
     return <DatingRoom district={district} />;
   }
 
-  if (district.id === 'my-free-cams') {
-    return <MyFreeCamsRoom />;
+  if (district.id === 'jerkmate-live') {
+    return <JerkmateLiveRoom />;
   }
 
   /* ── Dedicated GeneratePorn.ai takeover ── */
