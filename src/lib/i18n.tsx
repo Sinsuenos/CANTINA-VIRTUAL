@@ -65,6 +65,7 @@ export const T: Record<Lang, Record<string, string>> = {
     /* ── District names ── */
     'district.dating.name': 'Dating',
     'district.live-cams.name': 'Live Cams',
+    'district.my-free-cams.name': 'My Free Cams',
     'district.ai-companions.name': 'AI Companions',
     'district.fan-sites.name': 'Fansites',
     'district.pay-sites.name': 'Paysites',
@@ -80,6 +81,7 @@ export const T: Record<Lang, Record<string, string>> = {
       'Faint guitar. Tequila slides across the bar. Someone is always watching from the corner.',
     'district.live-cams.desc':
       'The deep alcove. Red lights behind frosted glass. You know what you want.',
+    'district.my-free-cams.desc': 'A live window into the night. The rooms are always changing.',
     'district.ai-companions.desc':
       'Where the cantina meets the coast. Neon hums behind every screen.',
     'district.fan-sites.desc':
@@ -294,6 +296,7 @@ export const T: Record<Lang, Record<string, string>> = {
     /* ── District names ── */
     'district.dating.name': 'Citas',
     'district.live-cams.name': 'Cámaras en Vivo',
+    'district.my-free-cams.name': 'My Free Cams',
     'district.ai-companions.name': 'Compañeros IA',
     'district.fan-sites.name': 'Sitios de Fans',
     'district.pay-sites.name': 'Sitios de Pago',
@@ -309,6 +312,7 @@ export const T: Record<Lang, Record<string, string>> = {
       'Una guitarra suena de fondo. El tequila se desliza por la barra. Alguien siempre observa desde la esquina.',
     'district.live-cams.desc':
       'El rincón más profundo. Luces rojas detrás del cristal esmerilado. Sabes lo que buscas.',
+    'district.my-free-cams.desc': 'Una ventana en vivo a la noche. Las salas siempre están cambiando.',
     'district.ai-companions.desc':
       'Donde la cantina se encuentra con la costa. El neón zumba detrás de cada pantalla.',
     'district.fan-sites.desc':
