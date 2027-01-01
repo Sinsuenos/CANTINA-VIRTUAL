@@ -6,6 +6,7 @@ import { EncounterCard } from './EncounterCard';
 import { DatingRoom } from './DatingRoom';
 import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
+import { NectarSpotlight } from './NectarSpotlight';
 
 
 interface DistrictSceneProps {
@@ -52,6 +53,10 @@ export function DistrictScene({ district }: DistrictSceneProps) {
 
         {/* Nectar cabinas — 3 doors only on the Nectar wing */}
         {district.id === 'nectar' && <NectarCabins />}
+
+        {(district.id === 'ai-companions' || district.id === 'gaming') && (
+          <NectarSpotlight context={district.id === 'gaming' ? 'games' : 'ai'} />
+        )}
 
         {/* Encounter cards — the people inside this place */}
         <div className="district-encounters">
