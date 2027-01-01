@@ -7,8 +7,8 @@ import { DatingRoom } from './DatingRoom';
 import { NectarCabins } from './NectarCabins';
 import { GeneratePornRoom } from './GeneratePornRoom';
 import { NectarSpotlight } from './NectarSpotlight';
-import { TransDateChatHead } from './TransDateChatHead';
 import { TransgenderCampaignBanners } from './TransgenderCampaignBanners';
+import { MyFreeCamsRoom } from './MyFreeCamsRoom';
 
 
 interface DistrictSceneProps {
@@ -21,6 +21,10 @@ export function DistrictScene({ district }: DistrictSceneProps) {
   /* ── Immersive room overrides ── */
   if (district.id === 'dating') {
     return <DatingRoom district={district} />;
+  }
+
+  if (district.id === 'my-free-cams') {
+    return <MyFreeCamsRoom />;
   }
 
   /* ── Dedicated GeneratePorn.ai takeover ── */
@@ -39,8 +43,6 @@ export function DistrictScene({ district }: DistrictSceneProps) {
 
       {/* Gradient overlay for readability */}
       <div className="district-scene-overlay" />
-
-      {district.id === 'our-mission' && <TransDateChatHead />}
 
       {/* Scene content */}
       <div className="district-scene-content">
