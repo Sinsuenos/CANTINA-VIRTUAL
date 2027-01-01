@@ -29,6 +29,29 @@ export function NectarSpotlight({ context }: { context: 'ai' | 'games' }) {
       <h3 id="nectar-spotlight-title" style={{ fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', lineHeight: 1.12, margin: '.55rem 0 .8rem', color: '#fff' }}>
         {es ? 'NECTAR AI: una conversación que puede convertirse en una historia' : 'NECTAR AI: where a conversation can become a whole story'}
       </h3>
+      <div
+        className="nectar-official-artwork"
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 190px), 1fr))',
+          gap: '12px',
+          margin: '1.2rem 0 1.5rem',
+        }}
+      >
+        <figure style={{ margin: 0, overflow: 'hidden', borderRadius: '13px', border: '1px solid rgba(255,255,255,.14)', background: '#08090d' }}>
+          <img src="https://cdn.sanity.io/images/bf00glst/production/f02262ee597f7b83a188991b36ff26c5aeae95be-370x719.png?auto=format&fit=max&w=740" alt="Nectar Comics official Explore gallery" loading="lazy" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'cover', objectPosition: 'top center' }} />
+          <figcaption style={{ padding: '.65rem .8rem', color: '#f4c56b', fontSize: '.78rem', fontWeight: 800, letterSpacing: '.08em' }}>{es ? 'CÓMICS · HISTORIAS EN VIÑETAS' : 'COMICS · STORIES IN PANELS'}</figcaption>
+        </figure>
+        <figure style={{ margin: 0, overflow: 'hidden', borderRadius: '13px', border: '1px solid rgba(255,255,255,.14)', background: '#08090d' }}>
+          <img src="https://cdn.sanity.io/images/bf00glst/production/2b436b97358f8b8f31a38300a453765ea6325c3a-370x719.png?auto=format&fit=max&w=740" alt="Nectar Comics official dialogue and thought balloon editor" loading="lazy" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'cover', objectPosition: 'top center' }} />
+          <figcaption style={{ padding: '.65rem .8rem', color: '#f4c56b', fontSize: '.78rem', fontWeight: 800, letterSpacing: '.08em' }}>{es ? 'DIÁLOGO · GLOBOS Y PANELES' : 'DIALOGUE · BALLOONS & PANELS'}</figcaption>
+        </figure>
+        <figure style={{ margin: 0, overflow: 'hidden', borderRadius: '13px', border: '1px solid rgba(255,255,255,.14)', background: '#08090d' }}>
+          <img src="https://cdn.sanity.io/images/bf00glst/production/c958d4ddc3dea591d74ee673f2bfd196bb2eabc7-370x639.png?auto=format&fit=max&w=740" alt="Nectar Studio Mode official story planning interface" loading="lazy" style={{ display: 'block', width: '100%', height: '220px', objectFit: 'cover', objectPosition: 'top center' }} />
+          <figcaption style={{ padding: '.65rem .8rem', color: '#f4c56b', fontSize: '.78rem', fontWeight: 800, letterSpacing: '.08em' }}>{es ? 'STUDIO · EPISODIOS CINEMATOGRÁFICOS' : 'STUDIO · CINEMATIC EPISODES'}</figcaption>
+        </figure>
+      </div>
+
       <p style={{ maxWidth: '900px', color: '#d6d0cc', lineHeight: 1.75, marginBottom: '1.1rem' }}>
         {es
           ? 'Nectar va más allá del chat tradicional. Puedes crear un personaje con apariencia, personalidad y trasfondo propios; conversar por mensajes; escuchar respuestas; hablar en llamadas de voz; y convertir una idea o conversación en imágenes, cómics de varios paneles o episodios cortos de video. Es una caja de herramientas para contar historias interactivas, no solamente una ventana de chat.'
