@@ -2,15 +2,16 @@
 
 export function GayCampaignBanner() {
   return (
-    <div className="gay-campaign-banners" aria-label="Featured gay dating offer">
+    <div className="campaign-banner-grid" aria-label="Featured gay dating offer">
       <a
-        className="gay-campaign-banner"
+        className="campaign-square-card"
         href="https://mennation.com/"
         target="_blank"
         rel="noopener noreferrer sponsored"
-        aria-label="Visit MenNation"
       >
-        <img src="/campaign-assets/transgender-brand-mark.jpg" alt="Pride campaign mark" loading="lazy" />
+        <span className="campaign-square-title">MENNATION</span>
+        <img src="/campaign-assets/transgender-brand-mark.jpg" alt="MenNation campaign artwork" loading="lazy" />
+        <span className="campaign-square-description">Meet men nearby. Start a conversation.</span>
       </a>
     </div>
   );
