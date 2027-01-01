@@ -5284,3 +5284,76 @@ a.nectar-cabin-card {
 @media (max-width: 640px) {
   .campaign-banner-grid { grid-template-columns: minmax(0, 300px); }
 }
+
+
+/* ── Jerkmate Live: compact navigation and lower-page promotions ── */
+@media (min-width: 769px) {
+  .cantina-layout-jerkmate .sidebar-hub {
+    width: 172px;
+    padding: 14px 0;
+  }
+  .cantina-layout-jerkmate .cantina-main {
+    margin-left: 172px;
+  }
+  .cantina-layout-jerkmate .district-scene-bg {
+    left: 172px;
+  }
+  .cantina-layout-jerkmate .sidebar-brand {
+    padding: 0 14px 10px;
+  }
+  .cantina-layout-jerkmate .sidebar-brand-name {
+    font-size: 12px;
+    letter-spacing: .14em;
+  }
+  .cantina-layout-jerkmate .sidebar-brand-sub {
+    font-size: 9px;
+    letter-spacing: .25em;
+  }
+  .cantina-layout-jerkmate .sidebar-divider {
+    margin: 6px 12px 10px;
+  }
+  .cantina-layout-jerkmate .sidebar-nav {
+    padding: 0 6px;
+    gap: 1px;
+  }
+  .cantina-layout-jerkmate .sidebar-item {
+    padding: 7px 8px;
+  }
+  .cantina-layout-jerkmate .sidebar-item-name {
+    font-size: 10px;
+    letter-spacing: .035em;
+    line-height: 1.25;
+  }
+  .cantina-layout-jerkmate .sidebar-back-hub {
+    padding: 7px 10px;
+    font-size: 11px;
+  }
+}
+.jerkmate-bottom-promos {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  width: min(100%, 980px);
+  margin: 24px auto 48px;
+  padding: 0 18px;
+}
+.jerkmate-bottom-promos .promo-gp-banner {
+  margin-top: 0;
+}
+.jerkmate-bottom-promos .promo-btns-stack {
+  margin: 0 auto;
+  width: min(100%, 760px);
+}
+.jerkmate-bottom-promos .district-nectar-teaser {
+  width: 100%;
+  margin: 0 auto;
+}
+@media (max-width: 768px) {
+  .jerkmate-bottom-promos {
+    margin: 18px auto 32px;
+    padding: 0 12px;
+  }
+}
