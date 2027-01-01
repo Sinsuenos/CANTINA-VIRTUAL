@@ -18,7 +18,6 @@
 export const SLUG_TO_ID: Record<string, string> = {
   'dating':        'dating',
   'live-cams':     'live-cams',
-  'my-free-cams':  'my-free-cams',
   'ai-companions': 'ai-companions',
   'fan-sites':     'fan-sites',
   'pay-sites':     'pay-sites',
