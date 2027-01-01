@@ -8,7 +8,7 @@ import { MariposaCenterpiece } from '@/components/cantina/MariposaCenterpiece';
 import { SmokeParticles } from '@/components/cantina/SmokeParticles';
 import { SidebarHub } from '@/components/cantina/SidebarHub';
 import { DistrictScene } from '@/components/cantina/DistrictScene';
-import { PassportModal, NectarToast, PointsWidget, type NectarToastData } from '@/components/nectar-engine';
+import { PassportModal, NectarToast, type NectarToastData } from '@/components/nectar-engine';
 import { useNectarEngine } from '@/lib/nectar-engine';
 import { hasCelebrated, markCelebrated } from '@/lib/nectar-engine/store';
 import { trackWingView } from '@/lib/ga4';
@@ -164,75 +164,32 @@ export function WingPage({ districtId }: { districtId: string }) {
 
         {activeDistrict !== 'jerkmate-live' && (
           <div className="wing-promo-stack">
-        {/* GeneratePorn.ai cross-promo banner - all wings except ai-porn-gen */}
-        {activeDistrict !== 'ai-porn-gen' && (
-          <a
-            href="https://t.vlmai-5.com/413627/10512/43094?aff_sub=AI&aff_sub2=GEN&aff_sub3=GOLFO&aff_sub4=SUENOS&aff_sub5=NOCTURNO&source=CANTINA"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="promo-gp-banner no-underline"
-          >
-            <img src="/generateporn-logo.svg" alt="" className="promo-gp-logo" />
-            <div className="promo-gp-center">
-              <span className="promo-gp-title">GENERATEPORN.AI</span>
-              <span className="promo-gp-sub">48 FREE CREDITS &middot; NO CARD REQUIRED</span>
+            {activeDistrict !== 'ai-porn-gen' && (
+              <a href="https://t.vlmai-5.com/413627/10512/43094?aff_sub=AI&aff_sub2=GEN&aff_sub3=GOLFO&aff_sub4=SUENOS&aff_sub5=NOCTURNO&source=CANTINA" target="_blank" rel="noopener noreferrer" className="promo-gp-banner no-underline">
+                <img src="/generateporn-logo.svg" alt="" className="promo-gp-logo" />
+                <div className="promo-gp-center">
+                  <span className="promo-gp-title">GENERATEPORN.AI</span>
+                  <span className="promo-gp-sub">48 FREE CREDITS &middot; NO CARD REQUIRED</span>
+                </div>
+                <img src="/generateporn-logo.svg" alt="" className="promo-gp-logo" />
+              </a>
+            )}
+            <div className="promo-btns-stack">
+              <a href="https://cantina-casita-total-offers.vercel.app" target="_blank" rel="noopener noreferrer" className="promo-btn-gold">🔥 All Affiliate Offers 70+ »</a>
+              <a href="https://sinaloa-suenos-ai-reviews.carrd.co" target="_blank" rel="noopener noreferrer" className="promo-btn-gold">🤖 AI Companion Reviews »</a>
             </div>
-            <img src="/generateporn-logo.svg" alt="" className="promo-gp-logo" />
-          </a>
-        )}
-
-        {/* Black/gold promo buttons — site-wide, all wings */}
-        <div className="promo-btns-stack">
-          <a
-            href="https://cantina-casita-total-offers.vercel.app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="promo-btn-gold"
-          >
-            🔥 All Affiliate Offers 70+ »
-          </a>
-          <a
-            href="https://sinaloa-suenos-ai-reviews.carrd.co"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="promo-btn-gold"
-          >
-            🤖 AI Companion Reviews »
-          </a>
-        </div>
-
-        {districtId === 'jerkmate-live' && (
-          <div className="jerkmate-bottom-points">
-            <PointsWidget onViewPassport={() => setShowPassport(true)} />
-          </div>
-        )}
-
-        {/* Nectar status — live points + future opportunities */}
-        <div className="district-nectar-teaser">
-          <div className="nectar-teaser-content">
-            <div className="nectar-teaser-header">
-              <span className="nectar-hud-icon">🦋</span>
-              <span
-                className="nectar-teaser-title"
-                style={{ color: 'var(--amber)' }}
-              >
-                {t.nectarPointsLabel} · {state.totalPoints} {t.nectarPointsUnit}
-              </span>
-              <span
-                className="nectar-teaser-soon"
-                style={{ color: 'var(--amber)', opacity: 0.7 }}
-              >
-                {config.sections.filter((s) => questStatus[s.id]).length}/{config.sections.length} {t.nectarProgress}
-              </span>
+            <div className="district-nectar-teaser">
+              <div className="nectar-teaser-content">
+                <div className="nectar-teaser-header">
+                  <span className="nectar-hud-icon">🦋</span>
+                  <span className="nectar-teaser-title" style={{ color: 'var(--amber)' }}>{t.nectarPointsLabel} · {state.totalPoints} {t.nectarPointsUnit}</span>
+                  <span className="nectar-teaser-soon" style={{ color: 'var(--amber)', opacity: 0.7 }}>{config.sections.filter((s) => questStatus[s.id]).length}/{config.sections.length} {t.nectarProgress}</span>
+                </div>
+                <p className="nectar-teaser-intro" style={{ color: 'var(--text-muted)' }}>{t.nectarFutureIntro}</p>
+                <p className="nectar-teaser-list" style={{ color: 'var(--text-dim)' }}>{t.nectarFutureList}</p>
+              </div>
             </div>
-            <p className="nectar-teaser-intro" style={{ color: 'var(--text-muted)' }}>
-              {t.nectarFutureIntro}
-            </p>
-            <p className="nectar-teaser-list" style={{ color: 'var(--text-dim)' }}>
-              {t.nectarFutureList}
-            </p>
           </div>
-        </div>
         )}
       </main>
 
