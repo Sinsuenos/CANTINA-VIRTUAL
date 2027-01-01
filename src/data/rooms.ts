@@ -45,7 +45,7 @@ export const RESIDENTS: Record<string, Resident> = {
     name: 'NECTAR AI',
     subtitle: '',
     description: 'IMMERSIVE AI COMPANIONS\nMEMORY, VOICE & VIDEO',
-    image: '/nectar-ai-300x250.png',
+    image: '/nectar-ai-300x250.jpg',
   },
   'dating-encounter': {
     id: 'dating-encounter',
