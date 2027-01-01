@@ -4998,3 +4998,48 @@ a.nectar-cabin-card {
     padding: 16px 20px;
   }
 }
+
+
+/* ── TRANSGENDER wing: linked campaign banners ── */
+.transgender-campaign-banners {
+  width: min(100%, 1040px);
+  margin: 24px auto 30px;
+  padding: 0 12px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  align-items: center;
+}
+.transgender-campaign-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 150px;
+  padding: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(123,45,142,.42);
+  border-radius: 6px;
+  background: rgba(10,14,23,.72);
+  box-shadow: 0 0 18px rgba(123,45,142,.12);
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.transgender-campaign-banner:hover {
+  border-color: var(--amber);
+  box-shadow: 0 0 24px rgba(218,177,42,.2);
+  transform: translateY(-2px);
+}
+.transgender-campaign-banner img {
+  display: block;
+  width: 100%;
+  max-width: 480px;
+  max-height: 210px;
+  object-fit: contain;
+}
+@media (max-width: 640px) {
+  .transgender-campaign-banners {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 18px auto 24px;
+  }
+  .transgender-campaign-banner { min-height: 110px; }
+}
