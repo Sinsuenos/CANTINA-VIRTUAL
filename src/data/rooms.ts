@@ -514,6 +514,18 @@ export const DISTRICTS: District[] = [
     ],
   },
   {
+    id: 'my-free-cams',
+    name: 'My Free Cams',
+    subtitle: '',
+    neonClass: 'neon-amber',
+    dividerClass: 'divider-amber',
+    description: 'A live window into the night. The rooms are always changing.',
+    borderColor: 'rgba(212,160,23,0.3)',
+    textColor: 'var(--amber)',
+    bgImage: '/livecams-room.webp',
+    encounters: [],
+  },
+  {
     id: 'ai-porn-gen',
     name: 'AI PORN GENERATION',
     subtitle: '',
