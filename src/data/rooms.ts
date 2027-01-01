@@ -166,6 +166,13 @@ export const RESIDENTS: Record<string, Resident> = {
     description: '',
     image: 'https://www.imglnkx.com/10394/AmberBanner300x100-1.png',
   },
+  'manfinder': {
+    id: 'manfinder',
+    name: 'MANFINDER',
+    subtitle: '',
+    description: 'MEN SEEKING MEN. FIND YOUR CONNECTION.',
+    image: '/gay-offer.webp',
+  },
   'gay-offer': {
     id: 'gay-offer',
     name: 'LOCAL DATING',
@@ -628,6 +635,10 @@ export const DISTRICTS: District[] = [
       {
         residentId: 'gay-offer',
         href: 'https://t.acust-7.com/413627/4080/0?aff_sub=GAY&source=Cantina&po=6456&aff_sub5=SF_006OG000004lmDN',
+      },
+      {
+        residentId: 'manfinder',
+        href: 'https://t.datsk9.com/413627/6488?aff_sub=Cantina+&source=X&aff_sub5=SF_006OG000004lmDN',
       },
       {
         residentId: 'xlovegay-cams',
